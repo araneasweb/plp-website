@@ -135,9 +135,9 @@ article .header {
   }
 }
 
-@media (min-width: 640px) {
+@media (min-width: 50rem) {
   body {
-    width: 60rem;
+    width: 80rem;
     margin: 0 auto;
     padding: 0;
   }
