@@ -11,8 +11,8 @@ Welcome to CPSC 490S — Programming Language Paradigms!
 Use the menu above to find key course information and links to other course
 resources.
 
-## Updates
+## Lectures
 
 $partial("templates/post-list.html")$
 
-A total list of posts is available in the [archives](/archive.html).
+A total list of lectures is available in the [archives](/archive.html).
