@@ -1,4 +1,12 @@
 cradle:
-  cabal:
-    - path: "site.hs"
-      component: "plp-website:exe:site"
+  multi:
+    - path: "./site.hs"
+      config:
+        cradle:
+          cabal:
+            component: "plp-website:exe:site"
+    - path: "./posts"
+      config:
+        cradle:
+          direct:
+            arguments: []

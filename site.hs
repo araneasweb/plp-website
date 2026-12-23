@@ -35,7 +35,6 @@ postCtx =
 main :: IO ()
 main = do
     pandocCodeStyle <- fromRight <$> parseTheme <$> BS.readFile "./latte.theme"
-    print pandocCodeStyle
     hakyll $ do
         match "images/*" $ do
             route idRoute
