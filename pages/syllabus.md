@@ -18,8 +18,8 @@ William J. Bowman (any) <wilbowma@cs.ubc.ca> (faculty sponsor)
 I (Anahita) am the coordinator for this student directed seminar. Feel free to
 reach out to me over email with any questions or concerns about the course
 materials or logistics. If you don't feel comfortable discussing your concern
-with the coordinator, feel free to send an email to the faculty sponsor,
-William Bowman instead.
+with the coordinator, feel free to send an email to the faculty sponsor, William
+Bowman instead.
 
 # Learning Objectives
 
@@ -30,8 +30,8 @@ By the end of the course, you should be able to:
 - Recognise when to employ advanced type system features to encode structural
   and correctness invariants to catch otherwise difficult to find bugs at
   compile time.
-- Explain the correspondence between mathematical objects and programming and
-  be able to solve complex mathematical problems by writing programs.
+- Explain the correspondence between mathematical objects and programming and be
+  able to solve complex mathematical problems by writing programs.
 - Design and build a large nontrivial project in a functional or logic paradigm,
   use idiomatic patterns for the language, and communicate design choices in
   formal writing.
@@ -80,14 +80,16 @@ any provided solution and rubric, and the grading to show how you believe your
 solution should have been graded differently.
 
 For [PrairieLearn] assessments, submit an "issue" on the individual question.
-For in-class participation or the project, contact [Anahita](mailto:xa@student.ubc.ca).
-For later assessments, we may reduce the two week period for regrade requests.
+For in-class participation or the project, contact
+[Anahita](mailto:xa@student.ubc.ca). For later assessments, we may reduce the
+two week period for regrade requests.
 
 For regrades, the course staff will review the marking in context and respond
 with a final grade. The grade can go up or down based on review. The reviewed
 grade is final, but you are still welcome to communicate further concerns to us.
 
-For other concerns, see [UBC’s Review of Assigned Standing policy](https://vancouver.calendar.ubc.ca/campus-wide-policies-and-regulations/review-assigned-standing).
+For other concerns, see
+[UBC’s Review of Assigned Standing policy](https://vancouver.calendar.ubc.ca/campus-wide-policies-and-regulations/review-assigned-standing).
 
 # Important Dates
 
@@ -144,8 +146,8 @@ we may move faster or slower through some parts and add or drop topics.
 Outside of lecture time, most communication with the course staff should go
 through discussion in [Piazza], or sometimes via issues on [PrairieLearn]. For
 private matters you're not comfortable sharing there, definitely feel free to
-[e-mail us](#course-staff). In terms of [online systems](/resources.html#course-systems), we will use this website, [Piazza],
-and [PrairieLearn].
+[e-mail us](#course-staff). In terms of online systems, we will use this
+website, [Piazza], and [PrairieLearn].
 
 # Assignments
 
@@ -160,9 +162,9 @@ for 75% credit.
 
 Assignments are to be completed and submitted individually, but _with some
 caveats_ you may collaborate with anyone and any resource. Refer to the
-[Academic Conduct] guidelines **right away** for the caveats. (Roughly
-speaking: acknowledge any person/resource that helps you and take a short
-break before writing up your own solution on your own.)
+[Academic Conduct] guidelines **right away** for the caveats. (Roughly speaking:
+acknowledge any person/resource that helps you and take a short break before
+writing up your own solution on your own.)
 
 # In-Class Exercises
 
@@ -198,8 +200,8 @@ There will be three major stages to the project:
    feasibility plan.
 2. Complete a working prototype at a level of polish acceptable to share with
    your peers, then present it (with a slideshow or video).
-3. A typeset report (4-8 pages) and a complete, well documented repo
-   (with testing!)
+3. A typeset report (4-8 pages) and a complete, well documented repo (with
+   testing!)
 
 # Academic Conduct
 
@@ -239,13 +241,13 @@ short and to the point.
 **Projects:** Projects are group work. Within your project group, you may
 collaborate however you wish. You may also work with any person outside your
 group or any resource _subject to the rules for assignments above_ with the
-addition that you may use packages/libraries and adapt existing code (both
-_with clear citation_) as needed.
+addition that you may use packages/libraries and adapt existing code (both _with
+clear citation_) as needed.
 
 Violation of any of these rules constitutes academic misconduct and is subject
 to penalties ranging from a grade of zero on a particular assignment to
-indefinite suspension from the University. If you are uncertain as to what is
-or is not reasonable collaboration, or you’re having problems understanding or
+indefinite suspension from the University. If you are uncertain as to what is or
+is not reasonable collaboration, or you’re having problems understanding or
 keeping up, please contact the instructor or a TA. Don’t cheat! It sucks the
 soul from the course.
 
@@ -256,7 +258,6 @@ considered non-group-members and are _subject to the rules for assignments_.
 LLM-assisted codegen (i.e. Cursor, Claude Code, etc.) is expressly prohibited.
 
 [prairielearn]: https://us.prairielearn.com/pl/course_instance/XXXXXX
-[piazza]: https://piazza.com/ubc.ca/XXXXXX
+[piazza]: https://piazza.com/ubc.ca/mxz4mnfnt4j4mc
 [bonus points]: /bonus.html
-[schedule]: /schedule.html
 [resources]: /resources.html
